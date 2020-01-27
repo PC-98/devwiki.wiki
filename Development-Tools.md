@@ -14,6 +14,9 @@ PC-98 development primarily occurred in N88 BASIC, C, and x86 assembly language.
   * [QuickBASIC 4.5](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickBASIC%204.5%2FQuickBASIC%204.5%20%5BFD%5D.zip)
   * [QuickC](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickC%2FQuickC%20%5BFD%5D.zip)
   * [QuickC, alternate copy](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickC%2FQuickC%20%5BFD%5D%20%5BSet%201%5D.zip)
+* DJGPP (gcc)
+  * [DJGPP 2.03 libc patch for PC-98](https://www.vector.co.jp/soft/dos/prog/se210770.html)
+  * [Additional DJGPP downloads from Vector](https://www.vector.co.jp/vpack/filearea/dos/prog/c/gcc)
 * NEC
   * [N88-日本語BASIC(86) 6.1 (DOS)](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FN88-Nihongo%20BASIC%2886%29%20v6.1%20for%20MS-DOS%2FN88-Nihongo%20BASIC%2886%29%20v6.1%20for%20MS-DOS%20%5BFD%5D.zip)
   * [N88-日本語BASIC(86) 6.1 (Stand-alone)](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FN88-Nihongo%20BASIC%2886%29%20v6.1%2FN88-Nihongo%20BASIC%2886%29%20v6.1%20%28PC-9801RX%29%20%5BFD%20hdb%5D.zip)
