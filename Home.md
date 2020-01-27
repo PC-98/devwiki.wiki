@@ -4,4 +4,4 @@ The PC-98 Developer Wiki aims to create the first comprehensive and freely avail
 
 # Articles
 * [Development Tools](https://github.com/PC-98/devwiki/wiki/Development-Tools) - information about tools (such as compilers and editors) for PC-98 development
-* [Resources](https://github.com/PC-98/devwiki/wiki/Resources) - technical documentation consulted in the making of this wiki
+* [Resources](https://github.com/PC-98/devwiki/wiki/Resources) - technical documentation consulted in the course of creating this wiki
