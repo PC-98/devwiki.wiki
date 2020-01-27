@@ -14,6 +14,8 @@ PC-98 development primarily occurred in N88 BASIC, C, and x86 assembly language.
   * [QuickBASIC 4.5](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickBASIC%204.5%2FQuickBASIC%204.5%20%5BFD%5D.zip)
   * [QuickC](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickC%2FQuickC%20%5BFD%5D.zip)
   * [QuickC, alternate copy](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FQuickC%2FQuickC%20%5BFD%5D%20%5BSet%201%5D.zip)
+* Watcom/Open Watcom
+  * **Current versions of Open Watcom have various issues with PC-98 hardware. We have yet to investigate the status of older versions, which are known to have PC-98 compatibility within their libraries. More information is needed. We are also looking for copies of any and all Japanese-market versions of Watcom compilers.**
 ## Editors
 * MegaSoft
   * [MIFES 5.0](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/Utility.zip/%5BUtility%5D%2FMIFES%20Version%205.0%2FMIFES%20Version%205.0%20%5BFD%5D.zip)
