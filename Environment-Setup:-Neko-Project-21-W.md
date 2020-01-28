@@ -1,0 +1,8 @@
+**This article is a work in progress.**
+
+# Pre-requisite files 
+* Neko Project 21/W Emulator [download here, first link below「ダウンロード」for stable, second for beta](https://sites.google.com/site/np21win/download)
+  * At the time of writing, the current stable version is 0.86-rev69.
+* [PC-98 MS-DOS 6.2 Basic Set](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%5BFD%5D.zip)
+* [PC-98 MS-DOS 6.2 Extension Set](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%28Extensions%20Set%29%20%5BFD%5D.zip)
+* [PC-98 MS-DOS 6.2 Update](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%28Update%20Service%201996-01-12%29%20%5BFD%5D.zip)
