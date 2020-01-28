@@ -7,6 +7,7 @@
 * [PC-98 MS-DOS 6.2 Basic Set](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%5BFD%5D.zip)
 * [PC-98 MS-DOS 6.2 Extension Set](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%28Extensions%20Set%29%20%5BFD%5D.zip)
 * [PC-98 MS-DOS 6.2 Update](https://archive.org/download/NeoKobe-NecPc-98012017-11-17/OS.zip/%5BOS%5D%2FMS-DOS%206.20%2FMS-DOS%206.20%20%28Update%20Service%201996-01-12%29%20%5BFD%5D.zip)
+* [Virtual Floppy Image Converter](https://www.vector.co.jp/soft/win95/util/se151106.html)
 
 # Unpack and arrange files
 
